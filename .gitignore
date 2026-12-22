@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Dependencies and logs
+node_modules/
+*.log
+
+# Python
+__pycache__/
+.venv/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

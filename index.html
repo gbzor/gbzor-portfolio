@@ -1,165 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#f1f1ee" />
-  <meta name="description" content="Gabriel Azor — Information Technology student, full-stack developer." />
-  <title>Gabriel Azor</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Azor, full-stack developer</title>
+  <meta name="description" content="Gabriel Azor is an Information Technology student at Ateneo de Naga University who builds web applications and turns data into things people can use.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://gbzor.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gbzor.vercel.app/">
+  <meta property="og:title" content="Gabriel Azor">
+  <meta property="og:description" content="Full-stack and data. Naga City, Philippines.">
+  <meta property="og:image" content="https://gbzor.vercel.app/assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#projects">Skip to projects</a>
 
-  <div class="layout">
+  <nav class="nav" aria-label="Main">
+    <span class="nav-pill" aria-hidden="true"></span>
+    <a href="#home" aria-current="true">Home</a>
+    <a href="#github">GitHub</a>
+    <a href="#projects">Projects</a>
+    <a href="#tools">Tools</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-    <!-- ===== LEFT SIDEBAR ===== -->
-    <aside class="sidebar">
-      <div class="sidebar-head">
-        <span class="brand">Gabriel Azor</span>
-        <span class="brand-sub">it student, naga &mdash; building on the web</span>
-      </div>
-
-      <nav class="side-nav" aria-label="Primary">
-        <a href="#home" data-view="home" class="nav-item"><span class="nav-num">01</span>home</a>
-        <a href="#projects" data-view="projects" class="nav-item"><span class="nav-num">02</span>projects</a>
-        <a href="#tools" data-view="tools" class="nav-item"><span class="nav-num">03</span>tools</a>
-        <a href="#contact" data-view="contact" class="nav-item"><span class="nav-num">04</span>contact</a>
-      </nav>
-
-      <div class="sidebar-foot">
-        <span class="status">available for work</span>
-      </div>
-    </aside>
-
-    <!-- ===== MAIN CONTENT ===== -->
-    <main class="content">
-
-      <!-- HOME -->
-      <section class="view" id="view-home" data-view="home">
-        <div class="home">
-          <!-- PHOTO FRAME — your photo lives in me.jpg; swap that file (or
-               change the src below) to update it. -->
-          <figure class="photo-frame">
-            <img class="photo-img" src="me.jpg" alt="Gabriel Azor" />
-            <figcaption class="photo-ph">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L5 21"/></svg>
-              <span>Your photo here</span>
-            </figcaption>
-          </figure>
-
-          <div class="intro">
-            <p class="eyebrow">about</p>
-            <h1 class="intro-title">Hi, I&rsquo;m Gabriel.</h1>
-            <p class="intro-text">
-              I&rsquo;m an Information Technology student at Ateneo de Naga
-              University. I build web applications and turn data into things
-              people can <em>actually</em> use.
-            </p>
-            <p class="intro-meta">full-stack &amp; data &mdash; philippines</p>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-canvas">
+        <h1 class="name"><span class="name-first">Gabriel</span> <span class="name-last">Azor</span></h1>
+        <div class="intro">
+          <p>I’m an Information Technology student at Ateneo de Naga University. I build web applications and turn data into things people can use.</p>
+          <div class="actions">
+            <a class="button button-black" href="#projects">See projects</a>
+            <a class="button button-outline" href="mailto:jasonazor16@gmail.com">Email me</a>
           </div>
         </div>
-      </section>
-
-      <!-- PROJECTS -->
-      <section class="view" id="view-projects" data-view="projects" hidden>
-        <p class="eyebrow">projects</p>
-        <ol class="proj-list">
-          <li class="proj">
-            <a href="https://tama-ba.vercel.app/" target="_blank" rel="noopener" class="proj-link">
-              <span class="proj-num">01</span>
-              <span class="proj-body">
-                <h2 class="proj-title">Tama Ba?</h2>
-                <p class="proj-desc">A platform that helps young Filipinos spot disinformation.</p>
-              </span>
-              <span class="proj-cue">view&nbsp;&rarr;</span>
-            </a>
-          </li>
-          <li class="proj">
-            <a href="https://soft-rolypoly-1c5197.netlify.app/" target="_blank" rel="noopener" class="proj-link">
-              <span class="proj-num">02</span>
-              <span class="proj-body">
-                <h2 class="proj-title">Bloom</h2>
-                <p class="proj-desc">An offline-first PCOS pill &amp; symptom tracker.</p>
-              </span>
-              <span class="proj-cue">view&nbsp;&rarr;</span>
-            </a>
-          </li>
-        </ol>
-      </section>
-
-      <!-- TOOLS -->
-      <section class="view" id="view-tools" data-view="tools" hidden>
-        <p class="eyebrow">tools</p>
-        <dl class="tools">
-          <div class="tool-group">
-            <dt class="tool-cat">languages</dt>
-            <dd>
-              <ul class="tool-tags">
-                <li>JavaScript</li>
-                <li>TypeScript</li>
-                <li>Python</li>
-                <li>Java</li>
-                <li>PHP</li>
-                <li>SQL</li>
-              </ul>
-            </dd>
-          </div>
-          <div class="tool-group">
-            <dt class="tool-cat">frameworks &amp; tools</dt>
-            <dd>
-              <ul class="tool-tags">
-                <li>Next.js</li>
-                <li>React</li>
-                <li>Node.js</li>
-                <li>Docker</li>
-                <li>Git</li>
-              </ul>
-            </dd>
-          </div>
-          <div class="tool-group">
-            <dt class="tool-cat">deployment</dt>
-            <dd>
-              <ul class="tool-tags">
-                <li>GitHub</li>
-                <li>Vercel</li>
-                <li>Netlify</li>
-                <li>ngrok</li>
-              </ul>
-            </dd>
-          </div>
-          <div class="tool-group">
-            <dt class="tool-cat">ai tools</dt>
-            <dd>
-              <ul class="tool-tags">
-                <li>Claude</li>
-                <li>Gemini</li>
-                <li>Codex</li>
-                <li>Cursor</li>
-                <li>GitHub Copilot</li>
-                <li>Antigravity</li>
-              </ul>
-            </dd>
-          </div>
-        </dl>
-      </section>
-
-      <!-- CONTACT -->
-      <section class="view" id="view-contact" data-view="contact" hidden>
-        <p class="eyebrow">contact</p>
-        <h2 class="contact-title">Let&rsquo;s make <em>something</em>.</h2>
-        <a href="mailto:jasonazor16@gmail.com" class="contact-email">jasonazor16@gmail.com</a>
-        <ul class="contact-links">
-          <li><a href="https://github.com/gbzor" target="_blank" rel="noopener">github &rarr;</a></li>
-          <li><a href="https://www.linkedin.com/in/jason-gabriel-azor-63a764149" target="_blank" rel="noopener">linkedin &rarr;</a></li>
+        <ul class="facts">
+          <li class="available">Available for work</li>
+          <li>Full-stack and data</li>
+          <li>Naga City, Philippines</li>
         </ul>
-      </section>
+        <img class="portrait" src="/assets/portrait.svg" width="600" height="600" alt="Portrait of Gabriel Azor in a suit, smiling, drawn in small black squares" fetchpriority="high">
+      </div>
+    </section>
 
-    </main>
-  </div>
+    <section class="github dark" id="github" aria-labelledby="github-title">
+      <div class="wrap">
+        <div class="github-head">
+          <h2 class="section-title" id="github-title"><span id="total"></span> contributions <br>in the last year</h2>
+          <div class="github-summary">
+            <p id="summary">Loading activity from GitHub.</p>
+            <a class="button button-white" href="https://github.com/gbzor" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              Open GitHub profile
+            </a>
+          </div>
+        </div>
 
-  <script src="script.js"></script>
+        <div id="activity" hidden>
+          <div class="calendar" id="calendar"></div>
+          <div class="legend">
+            <p><span id="range"></span>One square per day. The bigger the square, the more contributions. <span id="updated"></span></p>
+            <p class="scale" aria-hidden="true">Fewer <i></i><i></i><i></i><i></i><i></i> More</p>
+          </div>
+
+          <div class="repos-head">
+            <h3>Recent repositories</h3>
+            <p id="since"></p>
+          </div>
+          <ul class="repos" id="repos"></ul>
+          <a class="button button-white" id="all-repos" href="https://github.com/gbzor?tab=repositories" target="_blank" rel="noopener">See all repositories</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap projects" id="projects" aria-labelledby="projects-title">
+      <h2 class="section-title" id="projects-title">Projects</h2>
+
+      <div class="project-grid">
+        <article class="project project-wide">
+          <div class="preview">
+            <img src="/assets/tama-ba.webp" width="2000" height="1000" loading="lazy" alt="Tama Ba? home page, with the headline Bago mo i-share, alamin muna, beside a quiz about a fake government aid post">
+          </div>
+          <div class="caption">
+            <div>
+              <h3>Tama Ba?</h3>
+              <p>A platform that helps young Filipinos spot disinformation.</p>
+            </div>
+            <ul class="links">
+              <li><a href="https://tama-ba.vercel.app/" target="_blank" rel="noopener">Open the site<span class="visually-hidden">, Tama Ba?</span></a></li>
+              <li><a href="https://github.com/gbzor/Tama-Ba-" target="_blank" rel="noopener">View the code<span class="visually-hidden">, Tama Ba?</span></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project-phone">
+          <div class="preview">
+            <img src="/assets/bloom.webp" width="937" height="1760" loading="lazy" alt="Bloom on a phone, showing a 12 day streak and a button to mark today’s pill as taken">
+          </div>
+          <div class="caption">
+            <div>
+              <h3>Bloom</h3>
+              <p>An offline-first PCOS pill and symptom tracker.</p>
+            </div>
+            <ul class="links">
+              <li><a href="https://soft-rolypoly-1c5197.netlify.app/" target="_blank" rel="noopener">Open the site<span class="visually-hidden">, Bloom</span></a></li>
+              <li><a href="https://github.com/gbzor/bloom-pcos" target="_blank" rel="noopener">View the code<span class="visually-hidden">, Bloom</span></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project-window">
+          <div class="preview">
+            <img src="/assets/astik-gate-pass.webp" width="1280" height="800" loading="lazy" alt="Astik GatePass sign-in page for students">
+          </div>
+          <div class="caption">
+            <div>
+              <h3>Astik Gate Pass</h3>
+              <p>Campus parking stickers for Ateneo de Naga University. Team project, in development.</p>
+            </div>
+            <ul class="links">
+              <li><a href="https://astik-gatepass-web.vercel.app/" target="_blank" rel="noopener">Open the site<span class="visually-hidden">, Astik Gate Pass</span></a></li>
+              <li><a href="https://github.com/gbzor/Astik-Gate-Pass" target="_blank" rel="noopener">View the code<span class="visually-hidden">, Astik Gate Pass</span></a></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap tools" id="tools" aria-labelledby="tools-title">
+      <h2 class="section-title" id="tools-title">Tools</h2>
+      <dl>
+        <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, Java, PHP, SQL</dd></div>
+        <div><dt>Frameworks</dt><dd>Next.js, React, Node.js, Express, FastAPI</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL, MySQL, Prisma</dd></div>
+        <div><dt>Shipping</dt><dd>Git, GitHub, Docker, Vercel, Netlify, ngrok</dd></div>
+        <div><dt>AI tools</dt><dd>Claude, Codex, Cursor, GitHub Copilot, Gemini, Antigravity</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="contact dark" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 class="closing" id="contact-title">Let’s make <br>something.</h2>
+      <div class="contact-row">
+        <a class="email" href="mailto:jasonazor16@gmail.com">jasonazor16@gmail.com</a>
+        <div class="actions">
+          <a class="button button-white" href="https://github.com/gbzor" target="_blank" rel="noopener">GitHub</a>
+          <a class="button button-white" href="https://www.linkedin.com/in/jason-gabriel-azor-63a764149" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <p class="signature"><span>Gabriel Azor</span> <span>Naga City, Philippines</span></p>
+    </div>
+  </footer>
 </body>
 </html>

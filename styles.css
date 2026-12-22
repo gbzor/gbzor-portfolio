@@ -138,8 +138,8 @@ img, svg { display: block; }
   border-radius: 99px;
   background: var(--black);
   transform: translateX(var(--pill-x, 6px));
-  transition: transform .4s var(--ease), width .4s var(--ease);
 }
+.nav.ready .nav-pill { transition: transform .4s var(--ease), width .4s var(--ease); }
 
 /* ===== Hero ===== */
 .hero {

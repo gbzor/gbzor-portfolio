@@ -36,8 +36,12 @@ function requestNavUpdate() {
 
 window.addEventListener('scroll', requestNavUpdate, { passive: true });
 window.addEventListener('resize', requestNavUpdate);
-document.fonts.ready.then(updateNav);
 updateNav();
+/* Place the pill once the font has loaded, and only then let it slide. */
+document.fonts.ready.then(() => {
+  updateNav();
+  requestAnimationFrame(() => nav.classList.add('ready'));
+});
 
 /* ===== GitHub section ===== */
 const PITCH = 25.4;
@@ -71,6 +75,8 @@ function textElement(tag, className, text) {
 function busiestDay(days) {
   return days.reduce((best, day) => (day[1] > best[1] ? day : best));
 }
+
+let tooltipResize;
 
 function drawCalendar(allDays, animate) {
   const weeksInYear = Math.ceil(allDays.length / 7);
@@ -134,7 +140,9 @@ function drawCalendar(allDays, animate) {
     if (weekday >= 0 && weekday < 7 && index >= 0 && index < days.length) showTooltip(index);
   });
   svg.addEventListener('pointerleave', rest);
-  rest();
+  tooltipResize?.disconnect();
+  tooltipResize = new ResizeObserver(rest);
+  tooltipResize.observe(calendar);
   document.fonts.ready.then(rest);
 
   /* Once, on first view: squares grow from dots to their size. */

@@ -10,7 +10,7 @@ Live at **[gbzor.vercel.app](https://gbzor.vercel.app/)**.
 - **Black and white design.** The portrait and the GitHub calendar are drawn with the same squares, where size carries the information.
 - **GitHub section.** A year of contributions, one square per day, plus the repositories I committed to most recently, including team projects.
 - **Always available.** If GitHub can't be reached, the page shows a saved snapshot with its date.
-- **Work and CV.** What I do at BitBit, my part in each project, and a CV to download.
+- **Work.** What I do at BitBit and my part in each project.
 - **Responsive and accessible.** Works from 320px phones to large monitors, with keyboard support, readable contrast and reduced-motion support.
 - **Light.** No framework, no trackers and no third-party requests from the browser.
 
@@ -32,7 +32,7 @@ Live at **[gbzor.vercel.app](https://gbzor.vercel.app/)**.
 ├── api/github.js       GET /api/github: live data, or the snapshot
 ├── lib/github-data.js  The GitHub query, project descriptions and filters
 ├── data/github.json    Saved snapshot
-├── assets/             Font, portrait, screenshots, icon, CV
+├── assets/             Font, portrait, screenshots, icon
 ├── design/             Source photo and the script that draws the portrait
 ├── tests/              Tests for the GitHub data
 └── vercel.json         Security headers and caching
@@ -81,7 +81,6 @@ Check that it worked: the "Updated" date under the calendar shows today's date.
 | To change | Edit |
 | --- | --- |
 | Experience, projects, tools, education or contact details | `index.html` |
-| The CV | Replace `assets/Jason-Gabriel-M-Azor-CV.pdf`. Leave out private details such as a phone number, because the file is public |
 | A repository's description, or which ones are hidden | `lib/github-data.js` |
 | Colors | The tokens at the top of `styles.css` |
 | The portrait | Replace `design/me.jpg`, then run `python design/portrait.py` |

@@ -352,8 +352,10 @@ img, svg { display: block; }
   .repo-commits { grid-area: 1 / 4 / span 2; text-align: right; }
 }
 
-/* ===== Projects ===== */
-.projects { padding-block: clamp(96px, 10vw, 144px); }
+/* ===== Work: experience and projects ===== */
+.work { padding-block: clamp(96px, 10vw, 144px); }
+.work section + section { margin-top: clamp(96px, 10vw, 144px); scroll-margin-top: 112px; }
+.work .section-title + .project { margin-top: clamp(32px, 4vw, 56px); }
 
 .project-grid {
   display: grid;
@@ -373,6 +375,7 @@ img, svg { display: block; }
 
 .project-wide img { top: 12%; left: 8%; width: 168%; height: auto; border-radius: 12px 0 0; }
 .project-window img { top: 12%; left: 8%; width: 130%; height: auto; border-radius: 12px 0 0; }
+.project-headline img { width: 165%; } /* crops before the quiz column */
 .project-phone .preview { background: var(--black); }
 .project-phone img { top: 12%; left: 50%; width: 68%; height: auto; border-radius: 36px 36px 0 0; transform: translateX(-50%); }
 
@@ -383,21 +386,25 @@ img, svg { display: block; }
   gap: 12px 32px;
   margin-top: 20px;
 }
-.caption > div { flex: 1 1 15rem; max-width: 27rem; }
+.caption > div { flex: 1 1 15rem; max-width: 34rem; }
+.project-wide .caption > div { max-width: 42rem; }
+.project-grid .caption > div { flex-basis: 100%; } /* links go below the text */
 .caption h3 { font-weight: 600; font-size: clamp(1.3125rem, 1.95vw, 1.75rem); line-height: 1.2; letter-spacing: -.015em; }
-.caption p { margin-top: 6px; color: var(--soft); }
+.caption p { margin-top: 10px; text-wrap: pretty; }
+.caption .role { margin-top: 4px; }
+.caption .role, .caption .stack { color: var(--soft); }
 
 .links { display: flex; gap: 24px; }
 .links a { position: relative; display: inline-block; padding-block: 10px; margin-block: -6px; font-size: 1rem; font-weight: 500; text-underline-offset: .2em; text-decoration-thickness: 1px; }
 
 @media (min-width: 860px) {
-  .project-grid { grid-template-columns: 536fr 784fr; }
-  .project-wide { grid-column: 1 / -1; }
+  .project-grid { grid-template-columns: 784fr 536fr; }
   .project-wide .preview { aspect-ratio: 1344 / 640; }
   .project-wide img { top: 13.75%; left: 8.33%; width: 83.34%; border-radius: 20px 20px 0 0; }
   .project-phone .preview, .project-window .preview { aspect-ratio: auto; height: clamp(440px, 43vw, 700px); }
   .project-phone img { width: 56%; border-radius: 44px 44px 0 0; }
   .project-window img { top: 14%; left: 9.2%; width: auto; height: 86.5%; max-width: none; border-radius: 20px 0 0; }
+  .project-headline img { height: 104%; }
 }
 
 /* ===== Tools ===== */
@@ -406,6 +413,9 @@ img, svg { display: block; }
 .tools dl div { padding-block: clamp(20px, 1.9vw, 28px); border-top: 1px solid var(--line); }
 .tools dt { color: var(--soft); }
 .tools dd { font-weight: 600; font-size: clamp(1.5rem, 2.5vw, 2.25rem); line-height: 1.33; letter-spacing: -.015em; text-wrap: pretty; }
+
+.tools dl + .section-title { margin-top: clamp(80px, 9vw, 128px); }
+.tools dd span { display: block; margin-top: 4px; color: var(--soft); font-weight: 400; font-size: 1.0625rem; line-height: 1.5; letter-spacing: 0; }
 
 @media (min-width: 860px) {
   .tools dl div { display: grid; grid-template-columns: 23.8% 1fr; align-items: baseline; }

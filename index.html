@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gabriel Azor, full-stack developer</title>
-  <meta name="description" content="Gabriel Azor is an Information Technology student at Ateneo de Naga University who builds web applications and turns data into things people can use.">
+  <meta name="description" content="Jason Gabriel M. Azor is an Information Technology student at Ateneo de Naga University and co-founder of BitBit. He builds secure web applications, from database to interface.">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://gbzor.vercel.app/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gbzor.vercel.app/">
   <meta property="og:title" content="Gabriel Azor">
-  <meta property="og:description" content="Full-stack and data. Naga City, Philippines.">
+  <meta property="og:description" content="Full-stack developer and co-founder of BitBit. Naga City, Philippines.">
   <meta property="og:image" content="https://gbzor.vercel.app/assets/share.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
@@ -19,13 +19,13 @@
   <script src="/script.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#projects">Skip to projects</a>
+  <a class="skip" href="#work">Skip to my work</a>
 
   <nav class="nav" aria-label="Main">
     <span class="nav-pill" aria-hidden="true"></span>
     <a href="#home" aria-current="true">Home</a>
     <a href="#github">GitHub</a>
-    <a href="#projects">Projects</a>
+    <a href="#work">Work</a>
     <a href="#tools">Tools</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -35,15 +35,16 @@
       <div class="hero-canvas">
         <h1 class="name"><span class="name-first">Gabriel</span> <span class="name-last">Azor</span></h1>
         <div class="intro">
-          <p>I’m an Information Technology student at Ateneo de Naga University. I build web applications and turn data into things people can use.</p>
+          <p>I’m an Information Technology student at Ateneo de Naga University and co-founder of BitBit. I build secure web applications, from database to interface.</p>
           <div class="actions">
-            <a class="button button-black" href="#projects">See projects</a>
-            <a class="button button-outline" href="mailto:jasonazor16@gmail.com">Email me</a>
+            <a class="button button-black" href="#work">See my work</a>
+            <a class="button button-outline" href="/assets/Jason-Gabriel-M-Azor-CV.pdf" download>Download CV</a>
           </div>
         </div>
         <ul class="facts">
           <li class="available">Available for work</li>
-          <li>Full-stack and data</li>
+          <li>OJT, internship, full-time or freelance</li>
+          <li>Full-stack developer</li>
           <li>Naga City, Philippines</li>
         </ul>
         <img class="portrait" src="/assets/portrait.svg" width="600" height="600" alt="Portrait of Gabriel Azor in a suit, smiling, drawn in small black squares" fetchpriority="high">
@@ -80,18 +81,78 @@
       </div>
     </section>
 
-    <section class="wrap projects" id="projects" aria-labelledby="projects-title">
-      <h2 class="section-title" id="projects-title">Projects</h2>
-
-      <div class="project-grid">
+    <div class="wrap work" id="work">
+      <section aria-labelledby="experience-title">
+        <h2 class="section-title" id="experience-title">Experience</h2>
         <article class="project project-wide">
+          <div class="preview">
+            <img src="/assets/sali-ka.webp" width="2000" height="1000" loading="lazy" alt="Sali Ka home page, with the headline Your neighborhood, always up to something, and a search bar for nearby events">
+          </div>
+          <div class="caption">
+            <div>
+              <h3>BitBit</h3>
+              <p class="role">Co-founder and front-end developer, 2026 to present</p>
+              <p>BitBit is a startup project in Naga City. We’re building Sali Ka, a web app for finding, joining and hosting community events. I built its calendar filters, profiles, saved events and check-in staff screens.</p>
+              <p class="stack">React, TypeScript</p>
+            </div>
+            <ul class="links">
+              <li><a href="https://mock-sali-ka.vercel.app/" target="_blank" rel="noopener">Open the preview<span class="visually-hidden">, BitBit</span></a></li>
+              <li><a href="https://github.com/HeroVoltsy/BitBitProject" target="_blank" rel="noopener">View the code<span class="visually-hidden">, BitBit</span></a></li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 class="section-title" id="projects-title">Projects</h2>
+
+        <div class="project-grid">
+        <article class="project project-window">
+          <div class="preview">
+            <img src="/assets/astik-gate-pass.webp" width="1280" height="800" loading="lazy" alt="Astik GatePass sign-in page for students">
+          </div>
+          <div class="caption">
+            <div>
+              <h3>Astik Gate Pass</h3>
+              <p class="role">API developer in a team, October 2026 to present</p>
+              <p>Campus parking stickers for Ateneo de Naga University, in development. I built the REST APIs for accounts, vehicles, stickers and a live parking map, and fixed a flaw that let simultaneous requests pass the vehicle limit.</p>
+              <p class="stack">Node.js, Express, PostgreSQL</p>
+            </div>
+            <ul class="links">
+              <li><a href="https://astik-gatepass-web.vercel.app/" target="_blank" rel="noopener">Open the site<span class="visually-hidden">, Astik Gate Pass</span></a></li>
+              <li><a href="https://github.com/gbzor/Astik-Gate-Pass-Backend" target="_blank" rel="noopener">View the code<span class="visually-hidden">, Astik Gate Pass</span></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project-phone">
+          <div class="preview">
+            <img src="/assets/sra-skilltrack.webp" width="936" height="1896" loading="lazy" alt="SRA SkillTrack on a phone, showing a sample student on the purple level with four of six reading sets passed">
+          </div>
+          <div class="caption">
+            <div>
+              <h3>SRA SkillTrack</h3>
+              <p class="role">Team project, June to September 2026</p>
+              <p>Students log reading sets and follow their progress through SRA levels. I patched a critical Next.js sign-in bypass (CVE-2025-29927) and strengthened session security.</p>
+              <p class="stack">Next.js, PostgreSQL, Prisma</p>
+            </div>
+            <ul class="links">
+              <li><a href="https://sra-skill-track.vercel.app/" target="_blank" rel="noopener">Open the site<span class="visually-hidden">, SRA SkillTrack</span></a></li>
+              <li><a href="https://github.com/gbzor/SRA-Skill-Track-Web-App" target="_blank" rel="noopener">View the code<span class="visually-hidden">, SRA SkillTrack</span></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project-window project-headline">
           <div class="preview">
             <img src="/assets/tama-ba.webp" width="2000" height="1000" loading="lazy" alt="Tama Ba? home page, with the headline Bago mo i-share, alamin muna, beside a quiz about a fake government aid post">
           </div>
           <div class="caption">
             <div>
               <h3>Tama Ba?</h3>
-              <p>A platform that helps young Filipinos spot disinformation.</p>
+              <p class="role">Personal project, June 2026</p>
+              <p>Lessons, quizzes and a claim checker that help young Filipinos spot disinformation, with no account needed.</p>
+              <p class="stack">Next.js, TypeScript, Redis</p>
             </div>
             <ul class="links">
               <li><a href="https://tama-ba.vercel.app/" target="_blank" rel="noopener">Open the site<span class="visually-hidden">, Tama Ba?</span></a></li>
@@ -107,7 +168,9 @@
           <div class="caption">
             <div>
               <h3>Bloom</h3>
-              <p>An offline-first PCOS pill and symptom tracker.</p>
+              <p class="role">Personal project, June to July 2026</p>
+              <p>A PCOS pill and symptom tracker that works offline, with optional encrypted backups.</p>
+              <p class="stack">JavaScript, progressive web app</p>
             </div>
             <ul class="links">
               <li><a href="https://soft-rolypoly-1c5197.netlify.app/" target="_blank" rel="noopener">Open the site<span class="visually-hidden">, Bloom</span></a></li>
@@ -115,24 +178,9 @@
             </ul>
           </div>
         </article>
-
-        <article class="project project-window">
-          <div class="preview">
-            <img src="/assets/astik-gate-pass.webp" width="1280" height="800" loading="lazy" alt="Astik GatePass sign-in page for students">
-          </div>
-          <div class="caption">
-            <div>
-              <h3>Astik Gate Pass</h3>
-              <p>Campus parking stickers for Ateneo de Naga University. Team project, in development.</p>
-            </div>
-            <ul class="links">
-              <li><a href="https://astik-gatepass-web.vercel.app/" target="_blank" rel="noopener">Open the site<span class="visually-hidden">, Astik Gate Pass</span></a></li>
-              <li><a href="https://github.com/gbzor/Astik-Gate-Pass" target="_blank" rel="noopener">View the code<span class="visually-hidden">, Astik Gate Pass</span></a></li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
+        </div>
+      </section>
+    </div>
 
     <section class="wrap tools" id="tools" aria-labelledby="tools-title">
       <h2 class="section-title" id="tools-title">Tools</h2>
@@ -143,6 +191,12 @@
         <div><dt>Shipping</dt><dd>Git, GitHub, Docker, Vercel, Netlify, ngrok</dd></div>
         <div><dt>AI tools</dt><dd>Claude, Codex, Cursor, GitHub Copilot, Gemini, Antigravity</dd></div>
       </dl>
+
+      <h2 class="section-title" id="education">Education</h2>
+      <dl>
+        <div><dt>2024 to present</dt><dd>Bachelor of Science in Information Technology <span>Ateneo de Naga University. Currently in 3rd year.</span></dd></div>
+        <div><dt>2017 to 2023</dt><dd>Naga City Science High School <span>Junior and Senior High School</span></dd></div>
+      </dl>
     </section>
   </main>
 
@@ -152,11 +206,12 @@
       <div class="contact-row">
         <a class="email" href="mailto:jasonazor16@gmail.com">jasonazor16@gmail.com</a>
         <div class="actions">
+          <a class="button button-white" href="/assets/Jason-Gabriel-M-Azor-CV.pdf" download>Download CV</a>
           <a class="button button-white" href="https://github.com/gbzor" target="_blank" rel="noopener">GitHub</a>
           <a class="button button-white" href="https://www.linkedin.com/in/jason-gabriel-azor-63a764149" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
-      <p class="signature"><span>Gabriel Azor</span> <span>Naga City, Philippines</span></p>
+      <p class="signature"><span>Jason Gabriel M. Azor</span> <span>Naga City, Philippines</span></p>
     </div>
   </footer>
 </body>
